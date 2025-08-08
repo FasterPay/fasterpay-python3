@@ -1,0 +1,5 @@
+.pypirc
+*.pyc
+test.py
+venv
+build
